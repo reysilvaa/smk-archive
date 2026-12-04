@@ -36,4 +36,4 @@ Monorepo arsip seluruh proyek era SMK (2020–2022) dari akun `reysilvaa`.
 | 2021 | `2021/odoo14-rapot` | `reysilvaa/Odoo14-Rapot` |
 | 2021 | `2021/reynald231213-profile` | `reysilvaa/Reynald231213` |
 | 2022 | `2022/node-react-laundry-ukk` | `reysilvaa/NODE_REACT--Laundry--UKK` |
-| 2024 | `2024/auth-node` | `reysilvaa/AUTH-NODE` |
+| 2021 | `2021/auth-node` | `reysilvaa/AUTH-NODE` |
